@@ -274,7 +274,8 @@
     .ep-card:hover .ep-thumb img { transform: scale(1.04); }
     .ep-date { font-size: 12.5px; color: var(--muted-2); font-weight: 600; margin-bottom: 10px; }
     .ep-title { font-size: 16.5px; font-weight: 700; line-height: 1.35; margin-bottom: 10px; }
-    .ep-view { font-size: 15.5px; font-weight: 500; color: var(--text); display: inline-block; text-decoration: underline; text-underline-offset: 0.18em; margin-top: auto; padding-top: 16px; }
+    .ep-links { display: flex; flex-wrap: wrap; gap: 16px; margin-top: auto; padding-top: 16px; }
+    .ep-view { font-size: 15.5px; font-weight: 500; color: var(--text); text-decoration: underline; text-underline-offset: 0.18em; }
     .ep-view:hover { opacity: 0.65; }
 
     /* ---------- RECENT EPISODES ---------- */
@@ -608,6 +609,7 @@
       <button class="tab-btn" data-filter="1">Season 1</button>
       <button class="tab-btn" data-filter="2">Season 2</button>
       <button class="tab-btn" data-filter="3">Season 3</button>
+      <button class="tab-btn" data-filter="4">Season 4</button>
     </div>
     <div class="recent-grid" id="recentGrid">
       <!-- filled by JS from episodes.json -->
@@ -636,11 +638,11 @@
         <a href="#be-a-guest" class="about-cta-pill">Share Your Story →</a>
         <div class="about-stats">
           <div>
-            <div class="stat-num">30+</div>
+            <div class="stat-num" id="stat-guests">30+</div>
             <div class="stat-label">Guests</div>
           </div>
           <div>
-            <div class="stat-num">03</div>
+            <div class="stat-num" id="stat-seasons">03</div>
             <div class="stat-label">Seasons</div>
           </div>
         </div>
@@ -786,7 +788,10 @@
         </a>
         <div class="ep-date">${escHtml(seasonLabel(ep))}</div>
         <div class="ep-title">${escHtml(ep.title)} &ndash; ${escHtml(ep.guest)}</div>
-        <a href="${escHtml(primaryHref)}" class="ep-view" target="_blank" rel="noopener noreferrer">Listen Now →</a>
+        <div class="ep-links">
+          ${ep.url ? `<a href="${escHtml(ep.url)}" class="ep-view" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>` : ''}
+          ${epSpotify ? `<a href="${escHtml(epSpotify)}" class="ep-view" target="_blank" rel="noopener noreferrer">Listen on Spotify</a>` : ''}
+        </div>
       </div>`;
   }
 
@@ -831,6 +836,12 @@
     }
 
     const { show, featured: featuredIds, episodes } = data;
+
+    // Stats — calculated from JSON
+    const statGuests = document.getElementById('stat-guests');
+    const statSeasons = document.getElementById('stat-seasons');
+    if (statGuests) statGuests.textContent = episodes.length + '+';
+    if (statSeasons) statSeasons.textContent = String(Math.max(...episodes.map(e => e.season))).padStart(2, '0');
 
     // Hero platform badges
     document.getElementById('platformRow').innerHTML = buildPlatformBadges(show.platforms);

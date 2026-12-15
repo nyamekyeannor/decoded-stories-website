@@ -410,11 +410,90 @@
       "image": "assets/season-3/s3-ep10.jpg",
       "spotifyUrl": "https://podcasters.spotify.com/pod/show/annor--code/episodes/Finale--Season-3--Episode-10-She-Left-Github-To-Build-Her-Own-Empire-e3l0bmv",
       "url": "https://youtu.be/WAf6Qs2FmBY"
+    },
+    {
+      "id": "s4-ep01",
+      "season": 4,
+      "episodeLabel": "Episode 1",
+      "guest": "Jeremiah Peoples",
+      "title": "Imposter Syndrome Isn't Real to Him",
+      "category": "Mindset",
+      "date": "Aug 7, 2026",
+      "description": "Jeremiah Peoples shares his journey from military service to a successful tech career. He talks about balancing fatherhood with a demanding job, how his upbringing shaped his competitive spirit, and how he overcame imposter syndrome in tech. He also gets into building in public, the culture at Slack, and his passion for financial education.",
+      "image": "assets/Season-4/s4-ep01.jpg",
+      "spotifyUrl": "https://podcasters.spotify.com/pod/show/annor--code/episodes/Season-4--Episode-1-Imposter-Syndrome-Isnt-Real-to-Him-e3n3c4e",
+    "url": "https://youtu.be/yG_KyGo53aY"
+    },
+    {
+      "id": "s4-ep02",
+      "season": 4,
+      "episodeLabel": "Episode 2",
+      "guest": "Dillion Megida",
+      "title": "They Wanted Him To Fail",
+      "category": "Career Pivot",
+      "date": "Aug 28, 2026",
+      "description": "Dillion moved to the Netherlands for a tech job, and years later, one interview stood between him and being sent back to Nigeria. He opens up about the day his work visa expired, what it feels like to build a life you could lose overnight, and his path from studying computer science in Nigeria to becoming a developer advocate...",
+      "image": "assets/Season-4/s4-ep02.jpg",
+      "spotifyUrl": "https://podcasters.spotify.com/pod/show/annor--code/episodes/Season-4--Episode-2-They-Wanted-Him-To-Fail-e3nmgfl",
+    "url": "https://youtu.be/VVAcM41To1A"
+    },
+    {
+      "id": "s4-ep03",
+      "season": 4,
+      "episodeLabel": "Episode 3",
+      "guest": "Michael Pope",
+      "title": "Homeless to Almost $500K a Year",
+      "category": "Resilience",
+      "date": "Sep 25, 2026",
+      "description": "Michael Pope went from sleeping in a U-Haul van with his family to making almost half a million dollars a year at 22. When both of his parents got sick during his time at UNLV, Michael stopped waiting on a degree and taught himself to code between Dunkin' Donuts shifts on free Starbucks wifi. After more than a thousand applications, one late interview, and an hour-long palindrome problem, he landed his first dev job at $35K...",
+      "image": "assets/Season-4/s4-ep03.jpg",
+      "spotifyUrl": "https://podcasters.spotify.com/pod/show/annor--code/episodes/Season-4--Episode-3-Homeless-to-Almost-500K-a-Year-e3pd3ac",
+    "url": "https://youtu.be/pR7QoLZdqYI"
+    },
+    {
+      "id": "s4-ep04",
+      "season": 4,
+      "episodeLabel": "Episode 4",
+      "guest": "Fafa Modey",
+      "title": "Techies Aren't Boring: Fafa on Culture, AI, and Moving Countries",
+      "category": "Career Pivot",
+      "date": "Oct 2, 2026",
+      "description": "Fafa is a backend software engineer who builds with Python, but that's just what it says on paper. In this episode we get into growing up in a small town in Calabar, moving to the UK in the middle of a pandemic to study robotics as the only woman in her class, and how she landed her first tech job with a spreadsheet and a daily target...",
+      "image": "assets/Season-4/s4-ep04.jpg",
+      "spotifyUrl": "https://podcasters.spotify.com/pod/show/annor--code/episodes/Season-4--Episode-4Techies-Arent-Boring-Fafa-on-Culture--AI--and-Moving-Countries-e3po1ie",
+    "url": "https://youtu.be/Lz4zJqRNBzk"
+    },
+    {
+      "id": "s4-ep05",
+      "season": 4,
+      "episodeLabel": "Episode 5",
+      "guest": "Vince",
+      "title": "You Can't Afford To Give Up",
+      "category": "Resilience",
+      "date": "Oct 27, 2026",
+      "description": "When we recorded this episode, Vince was job hunting, freelancing during the day, and working overnight shifts at an Amazon sortation center. Today, he's a full-stack engineer and consultant at IBM. Before tech, Vince was cutting deer antlers into dog treats, running overnight shifts at Planet Fitness, and getting chased by thousands of angry bees in a beekeeping suit...",
+      "image": "assets/Season-4/s4-ep05.jpg",
+      "spotifyUrl": "https://podcasters.spotify.com/pod/show/annor--code/episodes/Season-4--Episode-5-You-Cant-Afford-To-Give-Up-e3r4iad",
+    "url": "https://youtu.be/NMwp5o5RhSQ"
+    },
+    {
+      "id": "s4-ep06",
+      "season": 4,
+      "episodeLabel": "Finale",
+      "guest": "Danny Thompson",
+      "title": "You Can Do More | Ceilings Don't Exist",
+      "category": "Resilience",
+      "date": "Nov 13, 2026",
+      "description": "For this Season 4 finale, I sat down with Danny Thompson. Before tech, Danny fried chicken at a gas station, made $21,000 a year, and pulled 100-hour weeks. We talk about what \"invest in yourself\" actually means when you're broke, why he went to 54 meetups in a single year, and much more!",
+      "image": "assets/Season-4/s4-ep06.jpg",
+      "spotifyUrl": "https://podcasters.spotify.com/pod/show/annor--code/episodes/Finale--Season-4--Episode-8-You-Can-Do-More--Ceilings-Dont-Exist-e3sbe6h",
+    "url": "https://youtu.be/3yOtqppxEHU"
     }
   ],
   "notes": [
-    "All 30 episodes now have both a real spotifyUrl AND a real YouTube url field — every episode is fully linked on both platforms.",
-    "Every episode still uses assets/thumb.jpg as a placeholder image — real per-episode thumbnails are the next step.",
-    "Apple Podcasts is still not live — keep showing it as 'soon' everywhere."
+    "Season 4 episodes 1–6 are added with real thumbnails and both Spotify and YouTube links — episode 6 is the finale.",
+    "All 36 episodes have both spotifyUrl and YouTube url.",
+    "Season 4 has real thumbnails in assets/Season-4.",
+    "Apple Podcasts is live at show level (show.platforms.apple); there are no per-episode Apple links."
   ]
 }
